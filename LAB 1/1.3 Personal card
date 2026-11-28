@@ -1,1 +1,10 @@
+public class Main {
+    public static void main(String[] args) {
 
+        System.out.println("NAME: YUSUF ABBAS AHMAD");
+        System.out.println("MATRIC NUMBER: ENG/COE/22/031");
+        System.out.println("DEPARTMENT: COMPUTER ENGINEERING");
+        System.out.println("FAVOURITE QUOTE: NEVER GIVE UP");
+
+    }
+}
